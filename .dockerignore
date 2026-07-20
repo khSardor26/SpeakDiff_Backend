@@ -1,0 +1,15 @@
+bin/
+obj/
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+appsettings.Development.json
+appsettings.*.local.json
+.env
+.env.*
+.git/
+.gitignore
+Dockerfile
+.dockerignore
