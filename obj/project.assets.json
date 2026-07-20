@@ -3478,11 +3478,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/SpeakDiff.Api.csproj",
+      "projectUniqueName": "/Users/furb-x/Desktop/SpeakDiff.Api/SpeakDiff.Api.csproj",
       "projectName": "SpeakDiff.Api",
-      "projectPath": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/SpeakDiff.Api.csproj",
+      "projectPath": "/Users/furb-x/Desktop/SpeakDiff.Api/SpeakDiff.Api.csproj",
       "packagesPath": "/Users/furb-x/.nuget/packages/",
-      "outputPath": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/obj/",
+      "outputPath": "/Users/furb-x/Desktop/SpeakDiff.Api/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/furb-x/.nuget/NuGet/NuGet.Config"

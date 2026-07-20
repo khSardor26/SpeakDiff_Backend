@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nzWQDo9xrdg=",
+  "dgSpecHash": "Xmpa7QcQP1A=",
   "success": true,
-  "projectFilePath": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/SpeakDiff.Api.csproj",
+  "projectFilePath": "/Users/furb-x/Desktop/SpeakDiff.Api/SpeakDiff.Api.csproj",
   "expectedPackageFiles": [
     "/Users/furb-x/.nuget/packages/deepcloner/0.10.4/deepcloner.0.10.4.nupkg.sha512",
     "/Users/furb-x/.nuget/packages/fluentassertions/7.2.2/fluentassertions.7.2.2.nupkg.sha512",
@@ -69,9 +69,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
-      "projectPath": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/SpeakDiff.Api.csproj",
+      "projectPath": "/Users/furb-x/Desktop/SpeakDiff.Api/SpeakDiff.Api.csproj",
       "warningLevel": 1,
-      "filePath": "/Users/furb-x/Desktop/candidateDNA/SpeakDiff.Api/SpeakDiff.Api.csproj",
+      "filePath": "/Users/furb-x/Desktop/SpeakDiff.Api/SpeakDiff.Api.csproj",
       "libraryId": "Microsoft.OpenApi",
       "targetGraphs": [
         "net10.0"
